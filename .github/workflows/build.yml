@@ -36,6 +36,8 @@ jobs:
             sn: gh
           - repo: rewards-in-pause
             sn: pr
+          - repo: carousel-lists
+            sn: cl
         target:
           - win
           - macm1
@@ -87,6 +89,8 @@ jobs:
             sn: gh
           - repo: rewards-in-pause
             sn: pr
+          - repo: carousel-lists
+            sn: cl
     steps:
       - uses: kingminer7/build-geode-mod-docker/merge@main
         if: >
